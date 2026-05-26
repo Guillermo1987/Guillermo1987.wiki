@@ -25,25 +25,15 @@
 ## Stack Técnico
 
 ```mermaid
-mindmap
-  root((Guillermo Ubeda))
-    Data & BI
-      Python
-      SQL
-      Pandas
-      Scikit-learn
-    Visualización
-      Power BI
-      Tableau
-      React + Recharts
-    DevOps & Cloud
-      Firebase
-      Git / GitHub
-      n8n
-    IA & Automatización
-      Claude API
-      n8n workflows
-      Paperclip
+graph LR
+    A((Guillermo Ubeda)) --> B[Data & BI]
+    A --> C[Visualización]
+    A --> D[DevOps & Cloud]
+    A --> E[IA & Automatización]
+    B --> B1[Python · SQL · Pandas · Scikit-learn]
+    C --> C1[Power BI · Tableau · React + Recharts]
+    D --> D1[Firebase · Git/GitHub · n8n]
+    E --> E1[Claude API · n8n workflows]
 ```
 
 ---
